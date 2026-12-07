@@ -1,6 +1,6 @@
 {
-  "name": "timer-app",
-  "short_name": "timer-app",
+  "name": "Rodion App",
+  "short_name": "Rodion App",
   "theme_color": "#1976d2",
   "background_color": "#fafafa",
   "display": "standalone",
